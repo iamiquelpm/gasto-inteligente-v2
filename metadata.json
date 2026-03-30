@@ -1,0 +1,5 @@
+{
+  "name": "GastoInteligente",
+  "description": "Registra gastos diarios y obtén consejos de ahorro personalizados con IA.",
+  "requestFramePermissions": []
+}
